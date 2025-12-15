@@ -1,0 +1,1 @@
+- [x] Modify healthGuide in controller/users/users.js to parse incoming question as JSON if possible, extracting message and image.
